@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-&#x20; <i>"Where logic meets ingenuity, mechanisms come to life."\</i>
+&#x20; <i>"Where logic meets ingenuity, mechanisms come to life."</i>
 </p>
 
 <p align="center">
